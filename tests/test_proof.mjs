@@ -1,0 +1,16 @@
+import fs from "node:fs";
+import vm from "node:vm";
+import assert from "node:assert/strict";
+import {webcrypto} from "node:crypto";
+const fixture=JSON.parse(fs.readFileSync(0,"utf8"));
+globalThis.window={isSecureContext:true};Object.defineProperty(globalThis,"crypto",{value:webcrypto,configurable:true});
+vm.runInThisContext(fs.readFileSync(new URL("../web/proof.js",import.meta.url),"utf8"));
+const verify=globalThis.window.QuorixProof.verifyBundle;
+assert.equal(await verify(fixture.bundle,fixture.validators,fixture.chain),true);
+assert.equal(await verify(fixture.state,fixture.validators,fixture.chain),true);
+const tampered=structuredClone(fixture.bundle);tampered.proof.value.args.amount=999;
+assert.equal(await verify(tampered,fixture.validators,fixture.chain),false);
+const sig=structuredClone(fixture.bundle);sig.certificate[0].sig="00".repeat(64);
+assert.equal(await verify(sig,fixture.validators,fixture.chain),false);
+assert.equal(await verify(fixture.bundle,fixture.validators,"other-chain"),false);
+console.log("5 independent JavaScript cryptographic proof assertions passed");

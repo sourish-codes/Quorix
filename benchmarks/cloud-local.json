@@ -1,0 +1,125 @@
+{
+  "rounds": 8,
+  "commits": 8,
+  "transactions": 32,
+  "p50_ms": 361.919,
+  "p95_ms": 426.298,
+  "tx_per_second": 11.37,
+  "routed_payload_bytes": 196732,
+  "sqlite_bytes": 1548384,
+  "peer_transport": {
+    "V1": {
+      "sent_bytes": 25482,
+      "received_unique_bytes": 33983,
+      "rejected_messages": 0,
+      "inbox_size": 72
+    },
+    "V2": {
+      "sent_bytes": 25482,
+      "received_unique_bytes": 33983,
+      "rejected_messages": 0,
+      "inbox_size": 72
+    },
+    "V3": {
+      "sent_bytes": 25491,
+      "received_unique_bytes": 33983,
+      "rejected_messages": 0,
+      "inbox_size": 72
+    },
+    "V4": {
+      "sent_bytes": 25494,
+      "received_unique_bytes": 33983,
+      "rejected_messages": 0,
+      "inbox_size": 72
+    }
+  },
+  "samples": [
+    {
+      "height": 1,
+      "round": 0,
+      "leader": "V1",
+      "committed": true,
+      "hash": "cd5091d4ea5968a657ddb0ce85c0757c91f9e27c741a6966a7f853211279a017",
+      "transactions": 4,
+      "duration_ms": 410.092,
+      "message_bytes": 24580
+    },
+    {
+      "height": 2,
+      "round": 0,
+      "leader": "V2",
+      "committed": true,
+      "hash": "796d9c92bf985426d315c903d95733068cc90a8f6f8c7f04ab9cb68f9ea9ccc1",
+      "transactions": 4,
+      "duration_ms": 254.929,
+      "message_bytes": 24580
+    },
+    {
+      "height": 3,
+      "round": 0,
+      "leader": "V3",
+      "committed": true,
+      "hash": "0bbfc94af04d5f4cd1e4d555c0ec1317c1c8dba42ba626a1ec59ccb1031898f6",
+      "transactions": 4,
+      "duration_ms": 265.613,
+      "message_bytes": 24592
+    },
+    {
+      "height": 4,
+      "round": 0,
+      "leader": "V4",
+      "committed": true,
+      "hash": "18231b40a33c5464136af878ef4611acaf7ed7caeba203d1ca15a9dc98d45f80",
+      "transactions": 4,
+      "duration_ms": 361.919,
+      "message_bytes": 24596
+    },
+    {
+      "height": 5,
+      "round": 0,
+      "leader": "V1",
+      "committed": true,
+      "hash": "d9778913bb622d57eaaa70468322bef51cb58f9a68f03007741dd0be02177fce",
+      "transactions": 4,
+      "duration_ms": 291.391,
+      "message_bytes": 24596
+    },
+    {
+      "height": 6,
+      "round": 0,
+      "leader": "V2",
+      "committed": true,
+      "hash": "0c29484e8e283df93271ad2e4dd5417cdd54e16f2971805d24e705b1be4ff03c",
+      "transactions": 4,
+      "duration_ms": 426.298,
+      "message_bytes": 24596
+    },
+    {
+      "height": 7,
+      "round": 0,
+      "leader": "V3",
+      "committed": true,
+      "hash": "4333b0535d41045110ff92dcb303af3331eaefa4170dccae327849e9d47d31f1",
+      "transactions": 4,
+      "duration_ms": 418.831,
+      "message_bytes": 24596
+    },
+    {
+      "height": 8,
+      "round": 0,
+      "leader": "V4",
+      "committed": true,
+      "hash": "1d0580a13cfa81e21c267d3c0f5f9ccba270115c5340ede8848a80641a2bef18",
+      "transactions": 4,
+      "duration_ms": 384.559,
+      "message_bytes": 24596
+    }
+  ],
+  "scope": "Measured isolated lab process runs, not a production network or raw network bandwidth",
+  "requested_blocks": 8,
+  "batch": 4,
+  "success": true,
+  "total_wall_seconds": 4.756,
+  "validator_processes": 4,
+  "note": "Process-pipe control plus authenticated TCP loopback gossip; fresh test ledger; includes consensus, SQLite and message routing, excludes UI."
+}

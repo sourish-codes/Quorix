@@ -1,0 +1,9 @@
+.quorix/
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-shm
+*.db-wal
+.env
+dist/
