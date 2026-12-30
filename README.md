@@ -1,5 +1,7 @@
 # Quorix
 
+[![Quorix checks](https://github.com/sourish-codes/Quorix/actions/workflows/ci.yml/badge.svg)](https://github.com/sourish-codes/Quorix/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **A local-first permissioned distributed-ledger engineering lab by Sourish Saha.**
 
 Quorix implements signed transactions, deterministic contracts, independently persisted validators, quorum certificates, authenticated TCP loopback gossip and controllable fault experiments. The original round-by-round lab remains available; the new validator-driven mode independently runs local consensus timeouts inside each process. It also supports certified epoch migration, verified checkpoint synchronization, seeded network impairment and persistent isolated benchmark comparisons.
