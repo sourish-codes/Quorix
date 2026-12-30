@@ -40,7 +40,7 @@ $env:PYTHONPATH = "."
 .\.venv\Scripts\python.exe tests/proof_fixture.py | node tests/test_proof.mjs
 ```
 
-Verified on the development computer and on Windows (26 December 2026): **32 Python tests** and **5 independent JavaScript proof assertions** passed. All 11 workspace views loaded in the browser with no console errors during navigation. GitHub Actions is configured; remote execution has not yet been verified.
+Verified on the development computer and on Windows (26 December 2026): **32 Python tests** and **5 independent JavaScript proof assertions** passed. All 11 workspace views loaded in the browser with no console errors during navigation. GitHub Actions verified the v0.2.0 release commit on 30 December 2026: all four matrix jobs passed on Ubuntu and Windows with Python 3.11 and 3.14, including the Python suite, JavaScript syntax checks and independent proof verification. See the [successful release CI run](https://github.com/sourish-codes/Quorix/actions/runs/52749212553).
 
 ### Observed development-computer benchmark
 
